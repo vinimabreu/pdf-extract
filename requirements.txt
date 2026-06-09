@@ -1,0 +1,12 @@
+# Core (the default local OCR + rule-based extractor path runs with only these)
+pymupdf>=1.24
+pytesseract>=0.3.10
+pillow>=10.0
+pydantic>=2.6
+
+# Optional cloud backends (imported lazily, only when selected)
+#   --ocr textract            needs boto3 + AWS credentials
+#   --extractor anthropic     needs anthropic + ANTHROPIC_API_KEY
+#   --extractor bedrock       needs boto3 + AWS credentials with Bedrock access
+boto3>=1.34
+anthropic>=0.40

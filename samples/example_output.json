@@ -1,0 +1,42 @@
+{
+  "source_pdf": "samples/invoice_scanned.pdf",
+  "page_count": 1,
+  "ocr_backend": "local",
+  "ocr_methods": [
+    "tesseract-ocr"
+  ],
+  "extractor": "rules",
+  "data": {
+    "invoice_number": "INV-2026-0042",
+    "invoice_date": "2026-06-09",
+    "due_date": "2026-07-09",
+    "vendor_name": "ACME Robotics Inc.",
+    "bill_to": "Globex Corporation",
+    "line_items": [
+      {
+        "description": "Industrial servo motor",
+        "quantity": 10.0,
+        "unit_price": 45.0,
+        "amount": 450.0
+      },
+      {
+        "description": "Aluminum chassis bracket",
+        "quantity": 4.0,
+        "unit_price": 18.5,
+        "amount": 74.0
+      },
+      {
+        "description": "Assembly labor (hours)",
+        "quantity": 12.0,
+        "unit_price": 90.0,
+        "amount": 1080.0
+      }
+    ],
+    "subtotal": 1604.0,
+    "tax": 136.34,
+    "total": 1740.34,
+    "currency": "USD"
+  },
+  "valid": true,
+  "validation_errors": []
+}
